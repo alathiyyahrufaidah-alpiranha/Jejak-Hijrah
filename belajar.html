@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LMS Mini - Jejak Hijrah</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Style khusus halaman belajar agar modular */
+        .lms-layout { display: flex; margin-top: 80px; min-height: 100vh; }
+        .sidebar { width: 300px; background: #fff; padding: 20px; border-right: 1px solid #eee; position: sticky; top: 80px; height: calc(100vh - 80px); overflow-y: auto; }
+        .main-content { flex: 1; padding: 40px; background: #fff; }
+        .course-nav { list-style: none; }
+        .course-nav li { margin-bottom: 15px; }
+        .course-nav .bab-title { font-weight: bold; color: var(--primary-color); display: block; margin-bottom: 5px; }
+        .course-nav .sub-list { list-style: none; padding-left: 15px; }
+        .course-nav .sub-list a { text-decoration: none; color: var(--text-muted); font-size: 0.9rem; }
+        .course-nav .sub-list a:hover { color: var(--secondary-color); }
+        .video-container { position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; margin: 20px 0; border-radius: 12px; }
+        .video-container iframe { position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0; }
+
+        @media (max-width: 768px) {
+            .lms-layout { flex-direction: column; }
+            .sidebar { width: 100%; height: auto; position: relative; top: 0; }
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">← JEJAK HIJRAH</a>
+            <span>LMS Mini: Modul Jejak Hijrah</span>
+        </div>
+    </nav>
+
+    <div class="container lms-layout">
+        <aside class="sidebar">
+            <h3>Daftar Materi</h3>
+            <ul class="course-nav">
+                <li>
+                    <span class="bab-title">Bab 1: Badai di Kota Makkah</span>
+                    <ul class="sub-list">
+                        <li><a href="#">1.1 Runtuhnya Kesombongan</a></li>
+                        <li><a href="#">1.2 Eskalasi Siksaan</a></li>
+                    </ul>
+                </li>
+                <li>
+                    <span class="bab-title">Bab 2: Membangun Madinah</span>
+                    <ul class="sub-list">
+                        <li><a href="#">2.1 Pembangunan Masjid</a></li>
+                        <li><a href="#">2.2 Deklarasi Ukhuwah</a></li>
+                    </ul>
+                </li>
+                <li>
+                    <span class="bab-title">Bab 3: Evaluasi Akhir</span>
+                    <ul class="sub-list">
+                        <li><a href="#">3.1 Kuis Komprehensif</a></li>
+                        <li><a href="#">3.2 Pencapaian Lencana</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </aside>
+
+        <main class="main-content">
+            <h1>Materi Interaktif Sirah Nabawiyah</h1>
+            <p>Fase Makkah hingga Madinah.</p>
+            <hr style="margin: 20px 0; border: 0; border-top: 1px solid #eee;">
+
+            <div id="konten-materi">
+                <h2>Ringkasan Bab 1</h2>
+                <p>Penolakan kaum Quraisy berujung pada siksaan fisik dan pemboikotan (Syi'ib Abu Thalib), memicu turunnya izin Allah untuk berhijrah.</p>
+                
+                <img src="https://i.ibb.co/NgXyFHX/materi-placeholder.png" alt="Ilustrasi materi pembelajaran" class="img-responsive rounded shadow" style="margin: 20px 0;">
+
+                <h2>Video Pembelajaran</h2>
+                <div class="video-container">
+                    <iframe src="https://www.youtube.com/embed/QLmwC1w2bPs" title="YouTube video player" allowfullscreen></iframe>
+                </div>
+
+                <div class="card" style="background-color: var(--accent-color); color: #000; margin-top: 30px;">
+                    <h4>Info Penting</h4>
+                    <p>Langkah strategis Nabi di Madinah: membangun masjid sentral, mempersaudarakan kaum, dan merumuskan konstitusi Piagam Madinah.</p>
+                </div>
+            </div>
+        </main>
+    </div>
+</body>
+</html>
